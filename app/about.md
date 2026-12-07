@@ -26,7 +26,7 @@ We start with questions, not answers. We ask why, follow the thread, and stay op
 
 ## What it's like to work at Good Machine
 
-> “GM has a real family feel. Slightly chaotic, mildly feral, but supportive.
+> GM has a real family feel. Slightly chaotic, mildly feral, but supportive.
 
 > I appreciate having the freedom to do what I think is right and approach the work in the most efficient way possible, rather than having to stick to an overly formal or dogmatic process. We just do the needful.
 
